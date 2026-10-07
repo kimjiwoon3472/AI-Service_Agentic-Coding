@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+.claude/settings.local.json
+.DS_Store
+9_Claude코드수정_2107_김지운.md
